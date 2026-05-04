@@ -1,0 +1,5 @@
+node_modules/
+downloaded_assets/
+busgo.db
+.env
+.DS_Store
